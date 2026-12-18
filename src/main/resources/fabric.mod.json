@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tominvest",
+  "version": "${version}",
+  "name": "TomInvest",
+  "description": "Liest alle paar Minuten /ah und /order Preise und schickt sie an die Invest-Website (nur MrTom787).",
+  "environment": "client",
+  "entrypoints": { "client": ["de.tommod.invest.TomInvest"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
